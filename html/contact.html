@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Contact - PE&D</title>
+	<link rel="stylesheet" href="../css/design.css">
+	<link rel="icon" href="../media/peed_logo_small_nobg.png">
+</head>
+
+<body>
+	<header id="menu-header">
+		<div id="top-header">
+			<a href="contact.html">
+				<img src="../media/drapeau_fr.png" alt="drapeau français" width="25">
+			</a>
+			<a href="contact_en.html">
+				<img src="../media/flag-400.png" alt="drapeau royaume-uni" width="25">
+			</a>
+		</div>
+		<div id="main-header">
+			<a href="index.html" id="menu-logo-link">
+				<img src="../media/peed_logo.jpg" alt="Logo PE&D" width="200">
+			</a>
+			<nav id="navbar">
+				<ul id="main-menu-list" style="list-style-type: none;">
+					<li class="menu-li-qsn"><a href="infos.html">QUI SOMMES-NOUS ?</a></li>
+					<li class="menu-li-actions"><a href="actions.html">NOS ACTIONS</a></li>
+					<li class="menu-li-event"><a href="evenement.html">EVENEMENTS</a></li>
+					<li class="menu-li-contact"><a href="contact.html" style="color: #f9a01b;">NOUS CONTACTER</a></li>
+					<li class="menu-li-dons"><a href="dons.html" style="color:white;">FAIRE UN DON</a></li>
+				</ul>
+			</nav>
+
+		</div>
+	</header>
+	<!-- Pour le formilaire -->
+	<main class="formulaire">
+		<section class="introduction">
+			<h2>Contactez-nous</h2>
+			<p>
+				Une question, une idée, une envie d'agir ?
+				Contactez Planète Enfants & Développement, nous serons heureux de vous répondre.
+			</p>
+		</section>
+
+		<!-- Conteneur qui divise la page en deux -->
+		<div class="double-formulaire">
+			<!-- Formulaire de contact -->
+			<section class="formulaire-contact">
+				<h2>Contactez-nous !</h2>
+				<form>
+					<ul>
+						<li>
+							<label for="nom">Nom :</label>
+							<input type="text" id="nom" name="nom" required>
+						</li>
+						<li>
+							<label for="prenom">Prénom :</label>
+							<input type="text" id="prenom" name="prenom" required>
+						</li>
+						<li>
+							<label for="email">Email :</label>
+							<input type="email" id="email" name="email" required>
+						</li>
+						<li>
+							<label for="motif">Motif :</label>
+							<select id="motif" name="motif" required>
+								<option value="">-- Choisir --</option>
+								<option value="question">Question</option>
+								<option value="suggestion">Suggestion</option>
+								<option value="don">Don</option>
+								<option value="autre">Autre</option>
+							</select>
+						</li>
+						<li>
+							<label for="message">Message :</label>
+							<textarea id="message" name="message" rows="5" required></textarea>
+						</li>
+						<li>
+							<label style="display: flex; align-items: center; gap: 8px;">
+								<input type="checkbox" required>
+								<span>J'accepte que mes informations soient utilisées pour répondre à ma demande</span>
+							</label>
+						</li>
+						<li>
+							<button type="submit">Envoyer</button>
+						</li>
+					</ul>
+				</form>
+			</section>
+
+			<!-- Formulaire bénévole -->
+			<section class="formulaire-benevole">
+				<h2>Devenez bénévole !</h2>
+				<form>
+					<ul>
+						<li>
+							<label for="nom-b">Nom :</label>
+							<input type="text" id="nom-b" name="nom-b" required>
+						</li>
+						<li>
+							<label for="prenom-b">Prénom :</label>
+							<input type="text" id="prenom-b" name="prenom-b" required>
+						</li>
+						<li>
+							<label for="email-b">Email :</label>
+							<input type="email" id="email-b" name="email-b" required>
+						</li>
+						<li>
+							<label for="disponibilite">Disponibilités :</label>
+							<select id="disponibilite" name="disponibilite" required>
+								<option value="">-- Choisir --</option>
+								<option value="week-end">Week-end</option>
+								<option value="soirs">En soirée</option>
+								<option value="vacances">Pendant les vacances</option>
+								<option value="autre">Autre</option>
+							</select>
+						</li>
+						<li>
+							<label for="motivation">Pourquoi voulez-vous devenir bénévole ?</label>
+							<textarea id="motivation" name="motivation" rows="5" required></textarea>
+						</li>
+						<li>
+							<label style="display: flex; align-items: center; gap: 8px;">
+								<input type="checkbox" required>
+								<span>J'accepte que mes informations soient utilisées pour être recontacté(e)</span>
+							</label>
+						</li>
+						<li>
+							<button type="submit">Envoyer</button>
+						</li>
+					</ul>
+				</form>
+			</section>
+		</div>
+
+		<!-- Section contact direct -->
+		<section class="contact-direct">
+			<h2>Ou contactez-nous directement</h2>
+			<div class="contact-icons">
+				<div class="contact-item">
+					<a href="tel:+33153348632">
+						<img src="../media/logo_tel_1.png" alt="Téléphone">
+						<p>Téléphone</p>
+						<span>+33 1 53 34 86 32</span>
+					</a>
+				</div>
+				<div class="contact-item">
+					<a href="mailto:siege@planete-eed.org">
+						<img src="../media/logo_mail_1.png" alt="Email">
+						<p>Email</p>
+						<span>siege@planete-eed.org</span>
+					</a>
+				</div>
+				<div class="contact-item">
+					<a href="https://www.facebook.com/PlaneteEnfantsDeveloppement/?locale=fr_FR" target="_blank">
+						<img src="../media/logo_fb_1.png" alt="Facebook">
+						<p>Facebook</p>
+						<span>Planète Enfants & Développement </span>
+					</a>
+				</div>
+				<div class="contact-item">
+					<a href="https://x.com/PlaneteEED" target="_blank">
+						<img src="../media/logo_x.png" alt="X">
+						<p>X</p>
+						<span>Planète Enfants & Développement </span>
+					</a>
+				</div>
+				<div class="adresse-item">
+					<a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x47e6727657ade5b7:0x9bb872beb1a803e?sa=X&ved=1t:8290&ictx=111%22" target="_blank">
+						<img src="../media/adresse_1.png" alt="Adresse">
+						<p>Adresse</p>
+						<span>53 Boulevard de Charonne, 75011 Paris</span>
+					</a>
+				</div>
+			</div>
+		</section>
+	</main>
+	<footer style="margin-top: -300px;">
+        <div id="footer-div">
+            <img id="footer-logo" src="../media/peed_logo-removebg-preview.png" alt="logo PEED">
+            <ul id="footer-images-list">
+                <li><img src="../media/32x32x1-1.png.webp" alt="pin">53, Bd de Charonne 75011 Paris</li>
+                <li><img src="../media/32x32x2-1.png.webp" alt="tel">+33 (0)1 53 34 86 32</li>
+                <li><img src="../media/32x32x3-1.png.webp" alt="link">siege@planete-eed.org</li>
+            </ul>
+            <ul id="footer-reseaux-sociaux">
+                <li>
+                    <a href="https://www.facebook.com/PlaneteEnfantsDeveloppement/" target="_blank">
+                        <img src="../media/fb_logo.png" alt="facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com/planeteenfantsdeveloppement/" target="_blank">
+                        <img src="../media/insta_logo.png" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com/PlaneteEnfantsDeveloppement/" target="_blank">
+                        <img src="../media/x_logo.png" alt="X">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/company/plan%C3%A8te-enfants" target="_blank">
+                        <img src="../media/linkedin_logo.png" alt="LinkedIn">
+                    </a>
+                </li>
+            </ul>
+            <ul id="footer-buttons-list" style="list-style-type: none;">
+                <li>
+                    <section id="footer-assos">
+                        <h2 class="footer-subtitle">Notre Association</h2>
+                        <div class="footer-yellow-line"></div>
+                        <ul id="footer-assos-list" style="list-style-type: none;margin-left:-40px;">
+                            <li><a href="infos.html">Qui sommes-nous ?</a></li>
+                            <li><a href="actions.html">Nos actions</a></li>
+                        </ul>
+                    </section>
+                </li>
+                <li>
+                    <section id="footer-event">
+                        <h2 class="footer-subtitle">Nos Projets</h2>
+                        <div class="footer-yellow-line"></div>
+                        <a href="evenement.html">Événements</a>
+                    </section>
+                </li>
+                <li>
+                    <section id="footer-contact">
+                        <h2 class="footer-subtitle">Nous Contacter</h2>
+                        <div class="footer-yellow-line"></div>
+                        <a href="contact.html">Contact</a>
+                    </section>
+                </li>
+                <li>
+                    <section id="footer-dons">
+                        <h2 class="footer-subtitle">Nous soutenir</h2>
+                        <div class="footer-yellow-line"></div>
+                        <a href="dons.html">Faire un don</a>
+                    </section>
+                </li>
+            </ul>
+            <ul id="footer-developpeurs">
+                <li>Adrien CRÉPIEUX</li>
+                <li>Jade RAKOTOHARISOA</li>
+                <li>Dang Minh TRAN</li>
+                <li>Marko VASOJEVIC</li>
+            </ul>
+        </div>
+        <div id="bottom-footer-div">
+            <p>© 2023 Planète Enfants & Développement – Catégorie juridique : 9220 – Association déclarée – SIRET :
+                33349104100070</p>
+        </div>
+    </footer>
+</body>
+
+</html>

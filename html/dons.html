@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Faire un don - PE&D</title>
+	<link rel="stylesheet" href="../css/design.css">
+	<link rel="icon" href="../media/peed_logo_small_nobg.png">
+</head>
+
+<body>
+	<header id="menu-header">
+		<div id="top-header">
+			<a href="dons.html"><img src="../media/drapeau_fr.png" alt="drapeau français" width="25"></a>
+			<a href="dons_en.html"><img src="../media/flag-400.png" alt="drapeau royaume-uni" width="25"></a>
+		</div>
+		<div id="main-header">
+			<a href="index.html" id="menu-logo-link"><img src="../media/peed_logo.jpg" alt="Logo PE&D" width="200"></a>
+			<nav id="navbar">
+				<ul id="main-menu-list" style="list-style-type: none;">
+					<li class="menu-li-qsn"><a href="infos.html">QUI SOMMES-NOUS ?</a></li>
+					<li class="menu-li-actions"><a href="actions.html">NOS ACTIONS</a></li>
+					<li class="menu-li-event"><a href="evenement.html">EVENEMENTS</a></li>
+					<li class="menu-li-contact"><a href="contact.html">NOUS CONTACTER</a></li>
+					<li class="menu-li-dons"><a href="dons.html" style="color:white;">FAIRE UN DON</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<section class="pourquoi-donner">
+		<h2>Pourquoi donner à PE&D</h2>
+
+		<div class="don-rubrique">
+			<h3>POUR VOTRE RÉDUCTION D'IMPÔTS</h3>
+			<p><strong>Impôt sur le revenu / Société :</strong> Votre don de 50 €, ne vous coûte que 17 € après
+				réduction d'impôts de 66%, dans la limite de 20% de votre revenu imposable. Le surplus étant reportable
+				5 ans.</p>
+		</div>
+
+		<div class="don-rubrique">
+			<h3>POUR PROTÉGER LES ENFANTS EN DIFFICULTÉ</h3>
+			<p>Planète Enfants & Développement protège, éduque et intègre près de 20 000 enfants vulnérables en moyenne
+				chaque année.</p>
+			<p>Nous agissons depuis 40 ans, au Cambodge, au Népal, au Vietnam, au Burkina Faso et depuis peu au Togo, en
+				Inde et en France.</p>
+		</div>
+
+		<div class="don-rubrique">
+			<h3>POUR NOTRE GESTION RIGOUREUSE</h3>
+			<p>84,4 % de nos dépenses consacrées à nos missions sociales en 2023.</p>
+			<p>Nos comptes sont audités chaque année par des commissaires aux comptes indépendants. Tous nos projets
+				sont évalués par des consultants externes.</p>
+		</div>
+	</section>
+
+	<main class="don-page">
+		<div class="don-sections-container">
+			<section class="don-section">
+				<h2>Mon don</h2>
+				<div class="don-choices">
+					<label class="don-option">
+						<input type="radio" name="montant" value="20">
+						<span>20 €</span>
+					</label>
+					<label class="don-option">
+						<input type="radio" name="montant" value="50">
+						<span>50 €</span>
+					</label>
+					<label class="don-option">
+						<input type="radio" name="montant" value="100">
+						<span>100 €</span>
+					</label>
+					<label class="don-option">
+						<input type="radio" name="montant" value="autre">
+						<span>Autre montant</span>
+					</label>
+				</div>
+				<input type="text" placeholder="Autre montant (€)">
+			</section>
+
+			<section class="don-section">
+				<h2>Mes coordonnées</h2>
+				<form class="coordonnees-form">
+					<label for="civilite">Civilité</label>
+					<select id="civilite" required>
+						<option value="">-- Sélectionnez --</option>
+						<option value="madame">Madame</option>
+						<option value="monsieur">Monsieur</option>
+					</select>
+					<input type="text" placeholder="Nom" required>
+					<input type="text" placeholder="Prénom" required>
+					<input type="email" placeholder="Adresse e-mail" required>
+					<input type="text" placeholder="Adresse postale" required>
+					<input type="text" placeholder="Ville" required>
+					<input type="text" placeholder="Code postal" required>
+				</form>
+			</section>
+
+			<section class="don-section">
+				<h2>Mon règlement</h2>
+				<div class="paiement-options">
+					<label class="mode-paiement">
+						<input type="radio" name="paiement" value="cb">
+						<span>Carte bancaire</span>
+					</label>
+					<label class="mode-paiement">
+						<input type="radio" name="paiement" value="paypal">
+						<span>PayPal</span>
+					</label>
+					<label class="mode-paiement">
+						<input type="radio" name="paiement" value="cheque">
+						<span>Chèque</span>
+					</label>
+					<label class="mode-paiement">
+						<input type="radio" name="paiement" value="virement">
+						<span>Virement</span>
+					</label>
+				</div>
+			</section>
+		</div>
+
+		<div class="checkbox-suivi">
+			<label>
+				<input type="checkbox" name="suivi-don">
+				Je souhaite être tenu(e) au courant de l’avancement de mon don
+			</label>
+			<label>
+				<input type="checkbox" name="annonces-similaires">
+				Je souhaite recevoir des annonces similaires
+			</label>
+		</div>
+
+		<div class="submit-don-container">
+			<a href="#merci" class="submit-don-btn">J'envoie mon don</a>
+		</div>
+	</main>
+
+	<div id="merci" class="merci">
+		<div class="merci-content">
+			<img src="../media/merci.png" alt="Merci pour votre don">
+			<a href="#" class="close-merci">Fermer</a>
+		</div>
+	</div>
+
+	<footer style="margin-top: -300px;">
+        <div id="footer-div">
+            <img id="footer-logo" src="../media/peed_logo-removebg-preview.png" alt="logo PEED">
+            <ul id="footer-images-list">
+                <li><img src="../media/32x32x1-1.png.webp" alt="pin">53, Bd de Charonne 75011 Paris</li>
+                <li><img src="../media/32x32x2-1.png.webp" alt="tel">+33 (0)1 53 34 86 32</li>
+                <li><img src="../media/32x32x3-1.png.webp" alt="link">siege@planete-eed.org</li>
+            </ul>
+            <ul id="footer-reseaux-sociaux">
+                <li>
+                    <a href="https://www.facebook.com/PlaneteEnfantsDeveloppement/" target="_blank">
+                        <img src="../media/fb_logo.png" alt="facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com/planeteenfantsdeveloppement/" target="_blank">
+                        <img src="../media/insta_logo.png" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com/PlaneteEnfantsDeveloppement/" target="_blank">
+                        <img src="../media/x_logo.png" alt="X">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/company/plan%C3%A8te-enfants" target="_blank">
+                        <img src="../media/linkedin_logo.png" alt="LinkedIn">
+                    </a>
+                </li>
+            </ul>
+            <ul id="footer-buttons-list" style="list-style-type: none;">
+                <li>
+                    <section id="footer-assos">
+                        <h2 class="footer-subtitle">Notre Association</h2>
+                        <div class="footer-yellow-line"></div>
+                        <ul id="footer-assos-list" style="list-style-type: none;margin-left:-40px;">
+                            <li><a href="infos.html">Qui sommes-nous ?</a></li>
+                            <li><a href="actions.html">Nos actions</a></li>
+                        </ul>
+                    </section>
+                </li>
+                <li>
+                    <section id="footer-event">
+                        <h2 class="footer-subtitle">Nos Projets</h2>
+                        <div class="footer-yellow-line"></div>
+                        <a href="evenement.html">Événements</a>
+                    </section>
+                </li>
+                <li>
+                    <section id="footer-contact">
+                        <h2 class="footer-subtitle">Nous Contacter</h2>
+                        <div class="footer-yellow-line"></div>
+                        <a href="contact.html">Contact</a>
+                    </section>
+                </li>
+                <li>
+                    <section id="footer-dons">
+                        <h2 class="footer-subtitle">Nous soutenir</h2>
+                        <div class="footer-yellow-line"></div>
+                        <a href="dons.html">Faire un don</a>
+                    </section>
+                </li>
+            </ul>
+            <ul id="footer-developpeurs">
+                <li>Adrien CRÉPIEUX</li>
+                <li>Jade RAKOTOHARISOA</li>
+                <li>Dang Minh TRAN</li>
+                <li>Marko VASOJEVIC</li>
+            </ul>
+        </div>
+        <div id="bottom-footer-div">
+            <p>© 2023 Planète Enfants & Développement – Catégorie juridique : 9220 – Association déclarée – SIRET :
+                33349104100070</p>
+        </div>
+    </footer>
+</body>
+
+</html>

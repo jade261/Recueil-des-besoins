@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Make a donation - PE&D</title>
+    <link rel="stylesheet" href="../css/design.css">
+    <link rel="icon" href="../media/peed_logo_small_nobg.png">
+</head>
+
+<body>
+    <header id="menu-header">
+        <div id="top-header">
+            <a href="dons.html"><img src="../media/drapeau_fr.png" alt="drapeau français" width="25"></a>
+            <a href="dons_en.html"><img src="../media/flag-400.png" alt="drapeau royaume-uni" width="25"></a>
+        </div>
+        <div id="main-header">
+            <a href="index_en.html" id="menu-logo-link"><img src="../media/peed_logo.jpg" alt="Logo PE&D" width="200"></a>
+            <nav id="navbar">
+                <ul id="main-menu-list" style="list-style-type: none;">
+                    <li class="menu-li-qsn"><a href="infos_en.html">WHO ARE WE ?</a></li>
+                    <li class="menu-li-actions"><a href="actions_en.html">OUR ACTIONS</a></li>
+                    <li class="menu-li-event"><a href="evenement_en.html">EVENTS</a></li>
+                    <li class="menu-li-contact"><a href="contact_en.html">CONTACT US</a></li>
+                    <li class="menu-li-dons"><a href="dons_en.html" style="color:white;">DONATION</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="pourquoi-donner">
+        <h2>Why donate to PE&D</h2>
+
+        <div class="don-rubrique">
+            <h3>FOR YOUR TAX REDUCTION</h3>
+            <p><strong>Income tax / Company:</strong> Your €50 donation will only cost you €17 after a 66% tax
+                reduction, up to a limit of 20% of your taxable income. Any excess can be carried forward for 5 years.
+            </p>
+        </div>
+
+        <div class="don-rubrique">
+            <h3>TO PROTECT CHILDREN IN DIFFICULTY</h3>
+            <p>Planète Enfants & Développement protects, educates and integrates nearly 20,000 vulnerable children on
+                average
+                each year.</p>
+            <p>We have been working for 40 years in Cambodia, Nepal, Vietnam, Burkina Faso, and more recently in Togo,
+                India, and France.</p>
+        </div>
+
+        <div class="don-rubrique">
+            <h3>FOR OUR RIGOROUS MANAGEMENT</h3>
+            <p>84.4% of our spending was dedicated to our social missions in 2023.</p>
+            <p>Our accounts are audited annually by independent auditors. All our projects
+                are evaluated by external consultants.</p>
+        </div>
+    </section>
+
+    <main class="don-page">
+        <div class="don-sections-container">
+            <section class="don-section">
+                <h2>My donation</h2>
+                <div class="don-choices">
+                    <label class="don-option">
+                        <input type="radio" name="montant" value="20">
+                        <span>20 €</span>
+                    </label>
+                    <label class="don-option">
+                        <input type="radio" name="montant" value="50">
+                        <span>50 €</span>
+                    </label>
+                    <label class="don-option">
+                        <input type="radio" name="montant" value="100">
+                        <span>100 €</span>
+                    </label>
+                    <label class="don-option">
+                        <input type="radio" name="montant" value="autre">
+                        <span>Other amount</span>
+                    </label>
+                </div>
+                <input type="text" placeholder="Other amount (€)">
+            </section>
+
+            <section class="don-section">
+                <h2>My contact details</h2>
+                <form class="coordonnees-form">
+                    <label for="civilite">Civility</label>
+                    <select id="civilite" required>
+                        <option value="">-- Select --</option>
+                        <option value="madame">Madam</option>
+                        <option value="monsieur">Sir</option>
+                    </select>
+                    <input type="text" placeholder="Last Name" required>
+                    <input type="text" placeholder="First Name" required>
+                    <input type="email" placeholder="e-mail" required>
+                    <input type="text" placeholder="Address" required>
+                    <input type="text" placeholder="City" required>
+                    <input type="text" placeholder="Postal Code" required>
+                </form>
+            </section>
+
+            <section class="don-section">
+                <h2>My payment</h2>
+                <div class="paiement-options">
+                    <label class="mode-paiement">
+                        <input type="radio" name="paiement" value="cb">
+                        <span>Bank Card</span>
+                    </label>
+                    <label class="mode-paiement">
+                        <input type="radio" name="paiement" value="paypal">
+                        <span>PayPal</span>
+                    </label>
+                    <label class="mode-paiement">
+                        <input type="radio" name="paiement" value="cheque">
+                        <span>Check</span>
+                    </label>
+                    <label class="mode-paiement">
+                        <input type="radio" name="paiement" value="virement">
+                        <span>Bank transfer</span>
+                    </label>
+                </div>
+            </section>
+        </div>
+
+        <div class="checkbox-suivi">
+            <label>
+                <input type="checkbox" name="suivi-don">
+                I would like to be kept informed of the progress of my donation
+            </label>
+            <label>
+                <input type="checkbox" name="annonces-similaires">
+                I would like to receive similar announcements
+            </label>
+        </div>
+
+        <div class="submit-don-container">
+            <a href="#merci" class="submit-don-btn">I'm sending my donation</a>
+        </div>
+    </main>
+
+    <div id="merci" class="merci">
+        <div class="merci-content">
+            <img src="../media/merci.png" alt="Merci pour votre don">
+            <a href="#" class="close-merci">Close</a>
+        </div>
+    </div>
+
+    <footer style="margin-top: -300px;">
+        <div id="footer-div">
+            <img id="footer-logo" src="../media/peed_logo-removebg-preview.png" alt="logo PEED">
+            <ul id="footer-images-list">
+                <li><img src="../media/32x32x1-1.png.webp" alt="pin">53, Bd de Charonne 75011 Paris</li>
+                <li><img src="../media/32x32x2-1.png.webp" alt="tel">+33 (0)1 53 34 86 32</li>
+                <li><img src="../media/32x32x3-1.png.webp" alt="link">siege@planete-eed.org</li>
+            </ul>
+            <ul id="footer-reseaux-sociaux">
+                <li>
+                    <a href="https://www.facebook.com/PlaneteEnfantsDeveloppement/" target="_blank">
+                        <img src="../media/fb_logo.png" alt="facebook">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.instagram.com/planeteenfantsdeveloppement/" target="_blank">
+                        <img src="../media/insta_logo.png" alt="Instagram">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.facebook.com/PlaneteEnfantsDeveloppement/" target="_blank">
+                        <img src="../media/x_logo.png" alt="X">
+                    </a>
+                </li>
+                <li>
+                    <a href="https://www.linkedin.com/company/plan%C3%A8te-enfants" target="_blank">
+                        <img src="../media/linkedin_logo.png" alt="LinkedIn">
+                    </a>
+                </li>
+            </ul>
+            <ul id="footer-buttons-list" style="list-style-type: none;">
+                <li>
+                    <section id="footer-assos">
+                        <h2 class="footer-subtitle">Our association</h2>
+                        <div class="footer-yellow-line"></div>
+                        <ul id="footer-assos-list" style="list-style-type: none;margin-left:-40px;">
+                            <li><a href="infos_en.html">Who are we ?</a></li>
+                            <li><a href="actions_en.html">Our actions</a></li>
+                        </ul>
+                    </section>
+                </li>
+                <li>
+                    <section id="footer-event">
+                        <h2 class="footer-subtitle">Our projects</h2>
+                        <div class="footer-yellow-line"></div>
+                        <a href="evenement_en.html">Events</a>
+                    </section>
+                </li>
+                <li>
+                    <section id="footer-contact">
+                        <h2 class="footer-subtitle">Contact us</h2>
+                        <div class="footer-yellow-line"></div>
+                        <a href="contact_en.html">Contact</a>
+                    </section>
+                </li>
+                <li>
+                    <section id="footer-dons">
+                        <h2 class="footer-subtitle">Support us</h2>
+                        <div class="footer-yellow-line"></div>
+                        <a href="dons_en.html">Make a donation</a>
+                    </section>
+                </li>
+            </ul>
+            <ul id="footer-developpeurs">
+                <li>Adrien CRÉPIEUX</li>
+                <li>Jade RAKOTOHARISOA</li>
+                <li>Dang Minh TRAN</li>
+                <li>Marko VASOJEVIC</li>
+            </ul>
+        </div>
+        <div id="bottom-footer-div">
+            <p>© 2023 Planète Enfants & Développement – Juridic category : 9220 – Declared association – SIRET :
+                33349104100070</p>
+        </div>
+    </footer>
+</body>
+
+</html>
